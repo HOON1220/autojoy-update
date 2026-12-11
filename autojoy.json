@@ -1,8 +1,15 @@
 {
   "app": "Auto JOY",
-  "latest": "1.0.21",
+  "latest": "1.0.22",
   "download": "https://drive.google.com/drive/folders/166yWH6BHx02dABk6Op-Q0k3BiMGqUsb4?usp=sharing",
   "notes": [
+    {
+      "version": "1.0.22",
+      "date": "2026-12-11",
+      "items": [
+        "설치본에서 만두·롱스톤 사용자도 자막 채널 스타일·그래픽 화풍이 전부 '훈'으로 나오던 것 고침 (켤 때 초대 코드를 넣은 뒤의 채널 이름을 쓰지 않았음 — 완성 영상 자막까지 훈 스타일이었음)"
+      ]
+    },
     {
       "version": "1.0.21",
       "date": "2026-12-11",
